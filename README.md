@@ -1,6 +1,6 @@
 # Hi, I'm Chukwuebuka Isaac Idika 👋
 
-**Mechanical Engineer & Data Analyst** | Lagos, Nigeria  
+**Mechanical Engineer & Data Analyst**    
 Turning messy multi-source data into clean models, interactive Power BI dashboards, and decision-ready business insights.
 
 ---
@@ -42,5 +42,5 @@ Turning messy multi-source data into clean models, interactive Power BI dashboar
 ---
 
 ## 📫 Let's Connect
-- **LinkedIn:** *(paste your LinkedIn profile URL here)*
+- **LinkedIn:** *https://www.linkedin.com/in/chukwuebuka-idika-isaac*
 - **Focus Areas:** Open to graduate trainee, entry-level, and internship roles across **Data Analytics, BI, Engineering, Operations, and Energy**.
